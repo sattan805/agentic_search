@@ -1,0 +1,12 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. CUSTRPT.
+       DATA DIVISION.
+       FILE SECTION.
+       FD  CUSTMST.
+       COPY CUSTREC.
+       PROCEDURE DIVISION.
+       MAIN-PROC.
+           READ CUSTMST
+           DISPLAY CUST-ID
+           DISPLAY CUST-NAME
+           STOP RUN.

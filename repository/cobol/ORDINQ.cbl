@@ -1,0 +1,12 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. ORDINQ.
+       DATA DIVISION.
+       FILE SECTION.
+       FD  ORDMST.
+       COPY ORDREC.
+       PROCEDURE DIVISION.
+       MAIN-PROC.
+           READ ORDMST
+           DISPLAY ORD-ID
+           DISPLAY ORD-CUST-ID
+           STOP RUN.
